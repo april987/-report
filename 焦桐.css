@@ -1,0 +1,97 @@
+*{
+   margin:2px;
+   padding:0;
+   box-sizing:border-box;
+}
+header{
+   background-color: #030404cc;
+   height:100px;
+   width:100%;
+
+}
+ header h1{
+   color: #fbf8f8;   
+   font-size:40px;
+   position:absolute;
+   left:50px;
+   top:0;
+   line-height:80px;
+   background-image: url(/焦桐logo.svg);
+   background-repeat: no-repeat;
+}
+header .famous{
+   color:white;
+   position:absolute;
+   left:5px;
+   top:0;
+   line-height:25vh;
+   
+}
+header h4 a{
+   color: #fbf8f8;   
+   font-size:20px;
+   position:absolute;
+  right:5vw;
+   top:0;
+   line-height:50px;
+    text-decoration:none;  
+}
+h4 a:hover{
+   color:rgb(143, 137, 141);
+   text-decoration:underline;
+}
+
+.one{
+   background-color:antiquewhite;
+   padding:5px;
+   background-image: url(/焦桐.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.one ol{
+   padding:2px;
+   position:relative;
+   left:6px;
+}
+.two{
+   background-color:rgb(154, 145, 145);
+   padding:5px;
+}
+.three{
+   background-color:rgb(151, 129, 100);
+   padding:5px;
+}
+.four{
+   background-color:rgb(171, 136, 136);
+   padding:5px;
+}
+.four ol{
+   padding:2px;
+   position:relative;
+   left:6px;
+}
+.five{
+   background-color:rgb(169, 147, 119);
+   padding:5px;
+}
+.five ul{
+   padding:2px;
+   position:relative;
+   left:6px;
+}
+
+
+footer{
+   background-color: #010101;
+   color:white;
+   text-align:center;
+   padding:10px;
+}
+footer a{
+   color:white;
+   text-decoration:none;  
+}
+footer a:hover{
+   color:rgb(143, 137, 141);
+   text-decoration:underline;
+}
