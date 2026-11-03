@@ -1,78 +1,132 @@
+@charset "UTF-8";
 *{
-   margin:2px;
+   margin:0;
    padding:0;
    box-sizing:border-box;
 }
 header{
-   background-color: #030404cc;
+   background-color: #a1944bcc;
    height:100px;
    width:100%;
 
 }
+
  header h1{
    color: #fbf8f8;   
-   font-size:40px;
+   font-size:1px;
    position:absolute;
    left:50px;
    top:0;
+  
    line-height:80px;
-   background-image: url(/焦桐logo.svg);
+   background-image: url(logo.png);
    background-repeat: no-repeat;
+   background-size: cover;
+   width:120px; height:80px;
+   text-indent: -9999px;
 }
 header .famous{
    color:white;
+  
    position:absolute;
-   left:5px;
+   right:5vw;
    top:0;
    line-height:25vh;
-   
 }
-header h4 a{
-   color: #fbf8f8;   
-   font-size:20px;
-   position:absolute;
-  right:5vw;
-   top:0;
-   line-height:50px;
-    text-decoration:none;  
+header a{
+   color:white;
+   text-decoration:none;
 }
-h4 a:hover{
-   color:rgb(143, 137, 141);
+header a:hover{
+   color:rgb(216, 129, 37);
    text-decoration:underline;
 }
+header ul{
+   position:absolute;
+   right:5vw;
+   top:0;
+   line-height:80px;
+}
+header li {
+    display:inline;
+    margin-right:2vw;   
+    font-size:20px;
+    text-decoration:none;  
+}
 
-.one{
-   background-color:antiquewhite;
-   padding:5px;
-   background-image: url(/焦桐.jpg);
+.top{
+    color:rgba(210, 198, 183, 0.8);
+    padding:5px;
+  
+   background-color:rgb(154, 145, 145);
+   height: 120vh;
+    background-image: url(author3.png);
    background-repeat: no-repeat;
    background-size: cover;
+   background-position: center;
+  
 }
-.one ol{
-   padding:2px;
+.top pre{
+   font-size:20px;
    position:relative;
-   left:6px;
+   left:30px;
+  
+}
+.one{
+  
+   color:rgba(250, 249, 249, 0.8);
+   background-image: url(背.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   padding:5px;
+   font-size:35px;
+}
+.one em{
+   color:rgb(247, 242, 242);
+   font-size:20px;
 }
 .two{
-   background-color:rgb(154, 145, 145);
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   flex-direction:column;
+   background-color:rgb(220, 212, 212);
    padding:5px;
+   font-size:35px;
+   color:rgba(6, 5, 5, 0.8);
 }
-.three{
-   background-color:rgb(151, 129, 100);
+.three{ 
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   flex-direction:column;
    padding:5px;
+   font-size:35px;
+   color:rgba(5, 5, 5, 0.8);
 }
 .four{
-   background-color:rgb(171, 136, 136);
-   padding:5px;
+   display:flex;
 }
-.four ol{
-   padding:2px;
-   position:relative;
-   left:6px;
+.four img{
+  width: 50%;
+   height: 500px;
+    object-fit:cover;
+}
+.four div{
+  width: 50%;
+  background-color:rgb(208, 200, 188);
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   flex-direction:column;
 }
 .five{
-   background-color:rgb(169, 147, 119);
+   background-image: url(/背景/黑背3.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
    padding:5px;
+   font-size:35px;
+   color:rgba(250, 249, 249, 0.8);
 }
 .five ul{
    padding:2px;
@@ -84,8 +138,11 @@ h4 a:hover{
 footer{
    background-color: #010101;
    color:white;
-   text-align:center;
-   padding:10px;
+   height:100px;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   font-size:20px;
 }
 footer a{
    color:white;
