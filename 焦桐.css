@@ -113,7 +113,6 @@ header li {
     object-fit:cover;
 }
 .four div{
-  width: 50%;
   background-color:rgb(208, 200, 188);
    display:flex;
    justify-content:center;

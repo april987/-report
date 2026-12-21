@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 秒點餐</title>
+</head>
+<body>
+  <h1>10 秒點餐</h1> 
+  <p id="message">按「開始」挑戰！</p>
+  <p>分數：<span id="score">0</span></p>
+  <button id="start">開始</button>
+  <button id="serve">上菜</button>
+  <script>
+  const scoretext=document.querySelector("#score");
+  const servebotton=document.querySelector("#serve");
+  const startbottn=document.querySelector("#start");
+  const message=document.querySelector("#message");
+
+  let score=0;
+  servebotton.disabled=true;
+  
+
+  startbottn.addEventListener("click",()=>{
+  score = 0
+  scoretext.textContent=score
+  startbottn.disabled=true;
+  servebotton.disabled=false;
+  message.textContent="開始！快點「上菜」！";
+  
+  setTimeout(()=>{
+  startbottn.disabled=false;
+  servebotton.disabled=true;
+  message.textContent= `時間到，你上了 ${score} 道菜！`
+  },10000)
+})
+   servebotton.addEventListener("click",()=>{
+    score+=1;
+    scoretext.textContent = score;
+})
+
+  </script>
+
+
+</body>
+</html>

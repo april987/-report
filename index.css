@@ -1,0 +1,78 @@
+@charset "UTF-8";
+*{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+   } 
+.lxgw-wenkai-tc-regular {
+  font-family: "LXGW WenKai TC", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.top {
+  
+  display: flex;
+   flex-direction: row;
+  align-items: center; /* 文字和圖片垂直置中 */
+
+}
+em{
+   font-style: oblique;
+}
+.top h1 {
+  width: 50%;
+  font-size: 100px;
+  font-style: initial;
+  color: #ffffff;
+  float: right;
+  text-decoration: underline wavy rgb(85, 127, 127);
+}
+
+.top img {
+  width: 50%;
+  float: right;
+}
+.second {
+   font-size: 27px;
+}
+.fun{
+   color: rgb(161, 109, 210);
+}
+.funny{
+   color: rgb(179, 148, 207);
+}
+.life{
+   font-size: 30px;
+}
+.reveal .book1 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 40%;
+  gap: 32px;
+}
+
+.reveal .book1 > dl {
+  display: block;
+  margin: 0;
+  text-align: left;
+}
+
+.reveal .book1 dt {
+  margin-bottom: 12px;
+}
+
+.reveal .book1 dd {
+  margin: 0;
+  font-size: 0.78em;
+  line-height: 1.5;
+}
+
+.reveal .book1 > img {
+  width: 100%;
+  height: 440px;
+  object-fit: contain;
+  margin: 0;
+}
+.book2{
+   display: flex;
+}

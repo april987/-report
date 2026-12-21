@@ -1,0 +1,39 @@
+@charset "UTF-8";
+header{
+    background-color: #080808;
+    top:0;
+    height: 100px;
+    width:100%;
+}
+h1{
+    color: #fbf8f8;   
+    font-size:40px;
+    position:absolute;
+    left:40px;
+    top:0;
+    line-height:80px;
+}
+main{
+    background-color: #b8a7a7;
+    padding: 20px;
+}
+nav{
+   
+    position:absolute;
+    right:5vw;
+    top:0;
+    line-height:50px;
+}
+nav ul{
+     color: #c9b683;
+      font-size:20px;
+}
+nav ul a{
+    color: #c9b683;
+    text-decoration:none;  
+}
+nav ul a:hover{
+    color:rgb(142, 140, 146);
+    text-decoration:underline;
+}
+    
