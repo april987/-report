@@ -9,7 +9,13 @@
   font-weight: 400;
   font-style: normal;
 }
-
+.meet{
+    display: flex;
+  text-align: center;
+}
+.answer{
+  display: flex;
+  text-align: center;}
 .top {
   
   display: flex;
@@ -22,8 +28,7 @@ em{
 }
 .top h1 {
   width: 50%;
-  font-size: 100px;
-  font-style: initial;
+  font: 100px initial;
   color: #ffffff;
   float: right;
   text-decoration: underline wavy rgb(85, 127, 127);
@@ -36,6 +41,7 @@ em{
 .second {
    font-size: 27px;
 }
+
 .fun{
    color: rgb(161, 109, 210);
 }
@@ -63,7 +69,7 @@ em{
 
 .reveal .book1 dd {
   margin: 0;
-  font-size: 0.78em;
+  font: 標楷體  0.78em  ;
   line-height: 1.5;
 }
 
